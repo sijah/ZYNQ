@@ -1,0 +1,1644 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "35c6336e-b772-405c-af98-ff8c4ad4e499")
+	(paper "A4")
+	(lib_symbols)
+	(rectangle
+		(start 287.02 182.0672)
+		(end 193.04 204.9272)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid fbca5bfb-20c6-474f-94ee-5c9c6cb896ff)
+	)
+	(text "Project Title"
+		(exclude_from_sim no)
+		(at 196.596 187.9092 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(thickness 0.3556)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "10b8dbe7-4b79-41a5-85ba-29cce19470c6")
+	)
+	(text "Sheet Name"
+		(exclude_from_sim no)
+		(at 248.92 194.7672 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(thickness 0.3556)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "1600c967-ef2e-4ee9-bf8e-7f0565534a29")
+	)
+	(text "PL SIDE"
+		(exclude_from_sim no)
+		(at 133.858 175.4632 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 1.016)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "2d2a60c7-8697-4fb4-a8ea-3139fb70956e")
+	)
+	(text "PS SIDE"
+		(exclude_from_sim no)
+		(at 133.642 127.2032 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 1.016)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "2d52c1d7-2917-4a39-80ae-3e3bcf9ca95e")
+	)
+	(text "${PROJECTNAME}"
+		(exclude_from_sim no)
+		(at 225.044 188.4172 0)
+		(effects
+			(font
+				(size 2.286 2.286)
+			)
+			(justify left bottom)
+		)
+		(uuid "5643d901-cbf0-4b6c-b56c-d9bf1be70249")
+	)
+	(text "/"
+		(exclude_from_sim no)
+		(at 246.38 204.1652 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "801c477b-318b-49af-87cc-c2a3ce2487da")
+	)
+	(text "${FILENAME}"
+		(exclude_from_sim no)
+		(at 227.33 198.5772 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "818b9569-c840-47eb-aa83-9a9ad7895ba0")
+	)
+	(text "Sheet Size"
+		(exclude_from_sim no)
+		(at 260.35 204.1652 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(thickness 0.3556)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "86d96597-0add-4883-85c7-046facae9d53")
+	)
+	(text "${#}"
+		(exclude_from_sim no)
+		(at 242.57 204.1652 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "88a0dac2-895a-4ca1-94a9-b423c7ded575")
+	)
+	(text "Date"
+		(exclude_from_sim no)
+		(at 196.596 204.1652 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(thickness 0.3556)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "8ff0b146-f7f6-45a0-9310-40a25c0097e9")
+	)
+	(text "Sheet"
+		(exclude_from_sim no)
+		(at 228.6 204.1652 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(thickness 0.3556)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "97b64e0d-ef63-4a9f-a160-041745d9ebbf")
+	)
+	(text "A4"
+		(exclude_from_sim no)
+		(at 278.13 204.1652 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "98c7585c-29cb-4122-b061-76ba65b6c662")
+	)
+	(text "${MODIFIEDDATE}"
+		(exclude_from_sim no)
+		(at 207.518 204.1652 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "9f5b9f06-da7d-4a0a-b9b0-704c984d93bb")
+	)
+	(text "Uğur KELEŞ"
+		(exclude_from_sim no)
+		(at 196.85 198.5772 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2ebb6b5-1c5d-4070-9494-264dfba05602")
+	)
+	(text "${##}"
+		(exclude_from_sim no)
+		(at 248.92 204.1652 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "c59f85d5-d9d4-4737-93c8-b5f5452e43d0")
+	)
+	(text "Drawn By"
+		(exclude_from_sim no)
+		(at 199.39 194.7672 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(thickness 0.3556)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "e149b9a5-e2b6-4618-85ce-e1f232d2695a")
+	)
+	(text "ZYNQ-7000 HIGH SPEED DESIGN"
+		(exclude_from_sim no)
+		(at 15.24 47.4472 0)
+		(effects
+			(font
+				(size 9.144 9.144)
+				(thickness 1.8288)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0b51e0a-350d-4750-8026-4c173109492f")
+	)
+	(bus
+		(pts
+			(xy 213.36 67.7672) (xy 190.5 67.7672)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "1327fbb6-1d1d-4a78-8d8b-264b86cc8081")
+	)
+	(wire
+		(pts
+			(xy 109.22 161.7472) (xy 111.76 161.7472)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21f103c7-1eaa-43c9-910f-c2257ee73d4a")
+	)
+	(wire
+		(pts
+			(xy 91.44 154.1272) (xy 109.22 154.1272)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23e42516-cbaa-45c2-8d38-76b8131be210")
+	)
+	(bus
+		(pts
+			(xy 91.44 169.3672) (xy 111.76 169.3672)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "2c6c0c56-25cd-4515-81d8-ac4e05f91cec")
+	)
+	(polyline
+		(pts
+			(xy 226.06 199.8472) (xy 226.06 204.9272)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "2d743d22-6102-428a-9a60-c327311548fa")
+	)
+	(polyline
+		(pts
+			(xy 193.04 189.6872) (xy 287.02 189.6872)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "320e11cd-2d82-4aa4-883f-dd12a2e3f73a")
+	)
+	(wire
+		(pts
+			(xy 58.42 80.4672) (xy 93.98 80.4672)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3948d74e-d532-4133-9456-147c4ad5aa1f")
+	)
+	(polyline
+		(pts
+			(xy 259.08 199.8472) (xy 259.08 204.9272)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "3c61dca7-6789-45cf-b85f-39328a82da69")
+	)
+	(bus
+		(pts
+			(xy 91.44 65.2272) (xy 111.76 65.2272)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "41d94f75-2632-4fb2-a1b8-ac1406044c51")
+	)
+	(bus
+		(pts
+			(xy 91.44 149.0472) (xy 111.76 149.0472)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "44b4a788-1d34-4a05-b5b2-fd7c29d6110a")
+	)
+	(bus
+		(pts
+			(xy 91.44 187.1472) (xy 111.76 187.1472)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "55bd657d-fada-485a-ae5a-a7cc442118e5")
+	)
+	(bus
+		(pts
+			(xy 190.5 80.4672) (xy 213.36 80.4672)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "62fe533f-73bb-4034-9344-55eeab03b994")
+	)
+	(polyline
+		(pts
+			(xy 193.04 199.8472) (xy 287.02 199.8472)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "670bf72d-00d8-4f58-8917-964d53c6700f")
+	)
+	(bus
+		(pts
+			(xy 213.36 166.8272) (xy 190.5 166.8272)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "6e142a49-2c6a-4b01-a765-1e41ab622409")
+	)
+	(wire
+		(pts
+			(xy 111.76 98.2472) (xy 91.44 98.2472)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f47cc82-8ad4-4553-a851-9e1a079f97fa")
+	)
+	(bus
+		(pts
+			(xy 213.36 116.0272) (xy 190.5 116.0272)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "73719984-63e3-4802-88cb-ed19f290e35a")
+	)
+	(polyline
+		(pts
+			(xy 223.52 189.6872) (xy 223.52 199.8472)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "779e1017-d103-4853-9731-afc632cb8cc1")
+	)
+	(wire
+		(pts
+			(xy 53.34 65.2272) (xy 58.42 65.2272)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77f81c0b-f2df-44f6-8576-834b3ce87ded")
+	)
+	(wire
+		(pts
+			(xy 58.42 65.2272) (xy 58.42 80.4672)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a37f59f-f579-48f1-8d26-cbcff25251e5")
+	)
+	(bus
+		(pts
+			(xy 213.36 62.6872) (xy 190.5 62.6872)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "87c6acb3-2e87-4439-8825-86f6b29422b4")
+	)
+	(wire
+		(pts
+			(xy 91.44 93.1672) (xy 111.76 93.1672)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89f78808-5f6a-484f-b7e0-828ae6aaa08e")
+	)
+	(bus
+		(pts
+			(xy 190.5 72.8472) (xy 213.36 72.8472)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "8a05ea95-e804-41b9-a5c4-2d4404c6f78a")
+	)
+	(bus
+		(pts
+			(xy 91.44 116.0272) (xy 111.76 116.0272)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "8ac1f09e-be88-49fd-8d74-345b78fdf50f")
+	)
+	(wire
+		(pts
+			(xy 93.98 80.4672) (xy 93.98 88.0872)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af288408-1bb1-49bb-beeb-716032fe2a50")
+	)
+	(bus
+		(pts
+			(xy 213.36 174.4472) (xy 190.5 174.4472)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "b2474b5d-c145-4a11-a9a3-6da446f952f8")
+	)
+	(bus
+		(pts
+			(xy 91.44 133.8072) (xy 111.76 133.8072)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "b298b0c9-84d2-4861-a701-4f316ebf1e69")
+	)
+	(wire
+		(pts
+			(xy 109.22 154.1272) (xy 109.22 161.7472)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c160f34c-778b-478b-9e33-bd429490e367")
+	)
+	(bus
+		(pts
+			(xy 213.36 57.6072) (xy 190.5 57.6072)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "db599c4e-6349-4344-80c1-2d6c37009711")
+	)
+	(bus
+		(pts
+			(xy 213.36 98.2472) (xy 190.5 98.2472)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "dc805d6f-9ece-4498-8427-d0f5cb396425")
+	)
+	(wire
+		(pts
+			(xy 93.98 88.0872) (xy 111.76 88.0872)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f00cd244-d69c-4cfc-aada-82a6e343b8da")
+	)
+	(label "DIFF34"
+		(at 203.2 166.8272 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify bottom)
+		)
+		(uuid "a556ecc0-d7b6-4970-bb2d-7615358d4451")
+	)
+	(label "RSCAN"
+		(at 104.14 133.8072 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ad4e622e-575c-403f-bc44-233449993768")
+	)
+	(label "SE35"
+		(at 203.2 174.4472 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify bottom)
+		)
+		(uuid "de05c51b-120b-460b-86a0-f9332ed438f6")
+	)
+	(sheet
+		(at 60.96 164.2872)
+		(size 30.48 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 142 124 195 1.0000)
+		)
+		(uuid "0587cf67-c57a-4f68-adc9-aacffd1ab12f")
+		(property "Sheetname" "U_ZHSD-HDMI"
+			(at 60.96 161.7472 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-HDMI.kicad_sch"
+			(at 60.96 164.2872 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "HDMI" passive
+			(at 91.44 169.3672 0)
+			(uuid "ebd02457-37f4-443d-9f1a-0a2835f2d7b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 156.6672)
+		(size 78.74 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 255 255 255 1)
+		)
+		(fill
+			(color 76 17 48 1.0000)
+		)
+		(uuid "0792d35b-6781-432c-a24b-0305e41b99e9")
+		(property "Sheetname" "U_ZHSD-ZYNQ-PL"
+			(at 111.76 192.2272 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-ZYNQ-PL.kicad_sch"
+			(at 111.76 194.7672 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "HDMI" passive
+			(at 111.76 169.3672 180)
+			(uuid "31af5925-8633-4f90-93ac-596d6b57adae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIPI" passive
+			(at 111.76 187.1472 180)
+			(uuid "97c2e392-d3b8-4897-9ff9-6cc3592d247c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PL_CLK_125" passive
+			(at 111.76 161.7472 180)
+			(uuid "2dfb338c-b1f2-43ef-9ea9-175f6faf02dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIFF_34" passive
+			(at 190.5 166.8272 0)
+			(uuid "13a7502d-3073-49a3-9acb-efd0da91b064")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SE_35" passive
+			(at 190.5 174.4472 0)
+			(uuid "4349575d-5502-45fc-8919-62c75297ef51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 52.5272)
+		(size 40.64 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 76 17 48 1)
+		)
+		(fill
+			(color 76 17 48 1.0000)
+		)
+		(uuid "295c3857-da61-4feb-9582-cae66186358d")
+		(property "Sheetname" "U_ZHSD-ZYNQ-CONFIG"
+			(at 111.76 49.9872 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-ZYNQ-CONFIG.kicad_sch"
+			(at 111.76 52.5272 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "ZYNQ-JTAG" passive
+			(at 111.76 65.2272 180)
+			(uuid "c2ecad7f-573d-46a0-a4a1-04e7a709052f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 60.96 182.0672)
+		(size 30.48 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 217 210 233 1.0000)
+		)
+		(uuid "319a73d1-e1f1-46d7-837c-e304595dce02")
+		(property "Sheetname" "U_ZHSD-MIPI-CSI2"
+			(at 60.96 179.5272 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-MIPI-CSI2.kicad_sch"
+			(at 60.96 182.0672 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "MIPI" passive
+			(at 91.44 187.1472 0)
+			(uuid "a358837f-d470-4a1b-8e96-769f3ff1cd26")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 60.96 52.5272)
+		(size 30.48 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 240 89 216 1.0000)
+		)
+		(uuid "40a1b0e6-2311-46d7-83f7-a75774e55ec7")
+		(property "Sheetname" "U_ZHSD-JTAG"
+			(at 60.96 49.9872 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-JTAG.kicad_sch"
+			(at 60.96 52.5272 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "ZYNQ-JTAG" passive
+			(at 91.44 65.2272 0)
+			(uuid "3dc81a3e-313b-4816-952b-59f58ae5fa13")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 60.96 128.7272)
+		(size 30.48 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 255 255 255 1.0000)
+		)
+		(uuid "61562fa7-ff46-4ae9-bf67-cdf344a91a7c")
+		(property "Sheetname" "U_ZHSD-RS485"
+			(at 60.96 126.1872 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-RS485-CAN.kicad_sch"
+			(at 60.96 128.7272 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "RS485-CAN" passive
+			(at 91.44 133.8072 0)
+			(uuid "d28d67ad-21ce-4008-9e9d-01f078850741")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 213.36 161.7472)
+		(size 30.48 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 128 255 128 1.0000)
+		)
+		(uuid "6b269cce-10bc-42e1-8da6-11b2d6693000")
+		(property "Sheetname" "U_ZHSD-PL-CONNS"
+			(at 213.36 159.2072 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-PL-CONNS.kicad_sch"
+			(at 213.36 161.7472 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "DIFF_34" passive
+			(at 213.36 166.8272 180)
+			(uuid "35d18625-9c43-4b93-acb1-657b47cb67f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SE_35" passive
+			(at 213.36 174.4472 180)
+			(uuid "2ac1d2eb-b8ce-4806-b901-abb358cce2bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 213.36 93.1672)
+		(size 30.48 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 128 255 128 1.0000)
+		)
+		(uuid "6fbb9a1c-9d23-4b1f-9a3f-6b12daeb6b18")
+		(property "Sheetname" "U_ZHSD-BOOT-STORAGE"
+			(at 213.36 90.6272 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-BOOT-STORAGE.kicad_sch"
+			(at 213.36 93.1672 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "QSPI" passive
+			(at 213.36 98.2472 180)
+			(uuid "291be894-0701-4ddd-bb1c-7f08f171bdf0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "eMMC" passive
+			(at 213.36 116.0272 180)
+			(uuid "ad19fdd4-4fa8-48ec-a01a-a91dedda93ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 60.96 146.5072)
+		(size 30.48 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 191 144 0 1.0000)
+		)
+		(uuid "7574f848-410a-4d44-81d9-f3eb5a2e14c7")
+		(property "Sheetname" "U_ZHSD-ETHERNET"
+			(at 60.96 143.9672 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-ETHERNET.kicad_sch"
+			(at 60.96 146.5072 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "ETH" passive
+			(at 91.44 149.0472 0)
+			(uuid "16fb09da-d4bc-4d0c-9292-8ca4f31a4094")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PL_CLK_125" passive
+			(at 91.44 154.1272 0)
+			(uuid "d17552ac-b0d4-4afb-b5d7-7c14e6f871b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 12.7 52.5272)
+		(size 40.64 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 128 255 128 1.0000)
+		)
+		(uuid "77bf15af-5731-4a0f-804e-c3e9d3220c39")
+		(property "Sheetname" "U_ZHSD-POWER"
+			(at 12.7 49.9872 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-POWER.kicad_sch"
+			(at 12.7 52.5272 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "PG_ALL" passive
+			(at 53.34 65.2272 0)
+			(uuid "15202354-b4d7-4815-bdec-5ff2493ac0e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 83.0072)
+		(size 78.74 73.66)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 76 17 48 1)
+		)
+		(fill
+			(color 76 17 48 1.0000)
+		)
+		(uuid "92a6e439-9162-4e41-949c-0c575ed6aa49")
+		(property "Sheetname" "U_ZHSD-ZYNQ-MIO"
+			(at 190.5 151.5872 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-ZYNQ-MIO.kicad_sch"
+			(at 190.5 154.1272 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "QSPI" passive
+			(at 190.5 98.2472 0)
+			(uuid "609341ef-ec56-4088-8597-5753b77a24b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "eMMC" passive
+			(at 190.5 116.0272 0)
+			(uuid "645f59b9-c22c-4fe7-971a-ca37b9813c9e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OTG_USB" passive
+			(at 111.76 116.0272 180)
+			(uuid "6e6dc196-6842-422e-90a5-935ef788b65f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ETH" passive
+			(at 111.76 149.0472 180)
+			(uuid "3b741a78-3d20-4a4d-9200-71a4e9e52d4a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_UART_TX" passive
+			(at 111.76 93.1672 180)
+			(uuid "024d9328-283b-4902-a27a-4846b2a5e14c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_UART_RX" passive
+			(at 111.76 98.2472 180)
+			(uuid "639ad444-67e9-4cf1-a1ee-208a7d510789")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RS485-CAN" passive
+			(at 111.76 133.8072 180)
+			(uuid "dd76afac-5561-4eff-85c6-db89219a04c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PG_ALL" passive
+			(at 111.76 88.0872 180)
+			(uuid "1ab73107-de59-4024-9c76-bc9be3b64478")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 60.96 110.9472)
+		(size 30.48 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 183 183 183 1.0000)
+		)
+		(uuid "9e267d93-c7a8-4014-8f94-f2245efacf4d")
+		(property "Sheetname" "U_ZHSD-USB-OTG"
+			(at 60.96 108.4072 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-USB-OTG.kicad_sch"
+			(at 60.96 110.9472 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "OTG_USB" passive
+			(at 91.44 116.0272 0)
+			(uuid "bbfb7b4d-9eb9-471b-8697-950cc3c5a848")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 52.5272)
+		(size 38.1 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 76 17 48 1)
+		)
+		(fill
+			(color 76 17 48 1.0000)
+		)
+		(uuid "a5e0d648-039f-4805-855a-687b3ea569a3")
+		(property "Sheetname" "U_ZHSD-ZYNQ-DDR"
+			(at 152.4 49.9872 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-ZYNQ-DDR.kicad_sch"
+			(at 152.4 52.5272 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "DDR3L_BL0" passive
+			(at 190.5 57.6072 0)
+			(uuid "ee907d65-0104-4068-b8a1-65f66057635a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DDR3_ACC" passive
+			(at 190.5 80.4672 0)
+			(uuid "a4eafc27-7078-4d1d-8ce7-77898e1738ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DDR3L_BL1" passive
+			(at 190.5 62.6872 0)
+			(uuid "7eb0cd9a-0223-4b92-ac50-65134f948cf5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DDR3L_BL2" passive
+			(at 190.5 67.7672 0)
+			(uuid "fe082df2-b2e7-4a33-a503-9c57f68cb161")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DDR3L_BL3" passive
+			(at 190.5 72.8472 0)
+			(uuid "036eef78-185a-46f1-838c-bbaf1d42c170")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 213.36 52.5272)
+		(size 30.48 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 164 194 244 1.0000)
+		)
+		(uuid "bc7dd952-7ddb-4d93-bdc0-69c120dab716")
+		(property "Sheetname" "U_ZHSD-DDR3L"
+			(at 213.36 49.9872 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-DDR3L.kicad_sch"
+			(at 213.36 52.5272 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "DDR3_ACC" passive
+			(at 213.36 80.4672 180)
+			(uuid "9d900538-970b-4042-8e56-7a4f97c7f1b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDR3L_BL0" passive
+			(at 213.36 57.6072 180)
+			(uuid "5a94a52c-77ca-48cb-91de-d3f0270fc5d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDR3L_BL1" passive
+			(at 213.36 62.6872 180)
+			(uuid "b835101f-277a-4445-b354-84075d4d39e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDR3L_BL2" passive
+			(at 213.36 67.7672 180)
+			(uuid "e6ba874e-d1cf-48c6-a6dc-1ce209a51c8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDR3L_BL3" passive
+			(at 213.36 72.8472 180)
+			(uuid "8f3a0e10-15d6-4a0e-8fe4-308a9c09a70b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 12.7 88.0872)
+		(size 40.64 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 204 65 37 1.0000)
+		)
+		(uuid "e8969ada-6342-4bf7-b841-4ede25a485d8")
+		(property "Sheetname" "U_ZHSD-ZYNQ-PWR"
+			(at 12.7 85.5472 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-ZYNQ-PWR.kicad_sch"
+			(at 12.7 88.0872 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 60.96 88.0872)
+		(size 30.48 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 124 105 105 1.0000)
+		)
+		(uuid "ead785b4-a170-4f0d-870f-4cb56fd49ade")
+		(property "Sheetname" "U_ZHSD-USB-UART"
+			(at 60.96 85.5472 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZHSD-USB-UART.kicad_sch"
+			(at 60.96 88.0872 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "USB_UART_TX" passive
+			(at 91.44 93.1672 0)
+			(uuid "ec472592-7e16-46b6-9fe9-06935004331a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_UART_RX" passive
+			(at 91.44 98.2472 0)
+			(uuid "5dcd6b73-3802-4a0b-a7c3-2664b7e5f935")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ZYNQ-HS-DEV"
+				(path "/804fb359-4e83-43ef-a80f-224ef20f672a/7c414286-63cf-4425-92a3-4468ede6acbf"
+					(page "11")
+				)
+			)
+		)
+	)
+)

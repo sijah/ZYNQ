@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 0)
+  (lib (name "ZYNQ-HS-DEV-altium-import")(type "KiCad")(uri "${KIPRJMOD}/ZYNQ-HS-DEV-altium-import.kicad_sym")(options "")(descr ""))
+)
